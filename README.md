@@ -59,9 +59,3 @@ Contribuições são bem-vindas! Sinta-se à vontade para:
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
-## 📞 Contato
-
-Seu Nome - [@seu_usuario](https://twitter.com/seu_usuario)
-
-Link do Projeto: [https://github.com/seu-usuario/AUGE](https://github.com/seu-usuario/AUGE)
