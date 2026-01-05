@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auge</title>
+    <link rel="stylesheet" href="./output.css">
+    <link rel="shortcut icon" href="./assets/favicon.png" type="image/png">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="fixed top-0 z-50 flex items-center justify-between w-full py-4 px-6 md:px-16 lg:px-24 xl:px-32 backdrop-blur">
+        <a href="#!">
+            <img class="h-12 w-auto" style="width: 150px;" src="./assets/logo.png" alt="logo" />
+        </a>
+
+        <div class="hidden md:flex items-center gap-8 transition duration-500">
+            <a href="#!" class="hover:text-blue-500 transition">
+                Início
+            </a>
+            <a href="#features" class="hover:text-blue-500 transition">
+                Recursos
+            </a>
+            <a href="#testimonials" class="hover:text-blue-500 transition">
+                Depoimentos
+            </a>
+            <a href="#pricing" class="hover:text-blue-500 transition">
+                Preços
+            </a>
+        </div>
+
+        <button class="hidden md:block px-6 py-2.5 bg-blue-600 hover:bg-blue-700 active:scale-95 transition-all rounded-full">
+            Teste grátis
+        </button>
+        <button id="open-menu" class="md:hidden active:scale-90 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu-icon lucide-menu"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+        </button>
+    </nav>
+    <div id="mobile-navlinks" class="fixed inset-0 z-100 bg-black/40 backdrop-blur flex flex-col items-center justify-center text-lg gap-8 md:hidden transition-transform duration-400 -translate-x-full">
+        <a href="#!">
+            Início
+        </a>
+        <a href="#features">
+            Recursos
+        </a>
+        <a href="#testimonials">
+            Depoimentos
+        </a>
+        <a href="#pricing">
+            Preços
+        </a>
+        <button id="close-menu" class="active:ring-3 active:ring-white aspect-square size-10 p-1 items-center justify-center bg-blue-600 hover:bg-blue-700 transition text-white rounded-md flex">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x-icon lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="relative flex flex-col items-center justify-center px-4 md:px-16 lg:px-24 xl:px-32">
+        <div class="absolute top-30 -z-10 left-1/4 size-72 bg-blue-600 blur-[300px]"></div>
+        <a href="https://prebuiltui.com?utm_source=pixels" class="group flex items-center gap-2 rounded-full p-1 pr-3 mt-44 text-blue-100 bg-blue-200/15">
+            <span class="bg-blue-800 text-white text-xs px-3.5 py-1 rounded-full">
+                NOVO
+            </span>
+            <p class="flex items-center gap-1">
+                <span>Experimente 30 dias grátis </span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right-icon lucide-chevron-right group-hover:translate-x-0.5 transition duration-300"><path d="m9 18 6-6-6-6"/></svg>
+            </p>
+        </a>
+        <h1 class="text-5xl/17 md:text-6xl/21 font-medium max-w-2xl text-center">
+            Template gratuito para iniciar seu 
+            <span class="move-gradient px-3 rounded-xl text-nowrap">site Next.js.</span>
+        </h1>
+        <p class="text-base text-center text-slate-200 max-w-lg mt-6">
+            Sem complexidade. Sem ruído. Apenas automação limpa e confiável para aumentar a eficiência da sua equipe.</p>
+        <div class="flex items-center gap-4 mt-8">
+            <button class="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-7 h-11">
+                Começar
+            </button>
+            <button class="flex items-center gap-2 border border-blue-900 hover:bg-blue-950/50 transition rounded-full px-6 h-11">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video-icon lucide-video"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+                <span>Ver demonstração</span>
+            </button>
+        </div>
+        <div class="flex flex-wrap justify-center items-center gap-4 md:gap-14 mt-12">
+            <p class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-icon lucide-check size-5 text-blue-600"><path d="M20 6 9 17l-5-5"/></svg>
+                <span class="text-slate-400">Sem cartão de crédito</span>
+            </p>
+            <p class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-icon lucide-check size-5 text-blue-600"><path d="M20 6 9 17l-5-5"/></svg>
+                <span class="text-slate-400">30 dias grátis</span>
+            </p>
+            <p class="flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check-icon lucide-check size-5 text-blue-600"><path d="M20 6 9 17l-5-5"/></svg>
+                <span class="text-slate-400">Configuração em 10 minutos</span>
+            </p>
+        </div>
+        <img src="./assets/hero-section-showcase.png"
+            class="w-full rounded-[15px] max-w-4xl mt-16"
+            alt="demonstração da seção hero"
+        />
+    </div>
+
+    <!-- Features Section -->
+    <section id="features" class="px-4 md:px-16 lg:px-24 xl:px-32 scroll-mt-20">
+        <p class="text-center font-medium text-blue-600 mt-28 px-10 py-2 rounded-full bg-blue-950/70 border border-blue-800 w-max mx-auto">
+            Recursos
+        </p>
+        <h3 class="text-3xl font-semibold text-center mx-auto mt-4">
+            O que você obtém
+        </h3>
+        <p class="text-slate-300 text-center mt-2 max-w-xl mx-auto">
+            Componentes, padrões e páginas — tudo que você precisa para lançar.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 md:gap-4 mt-16 px-6">
+            <div class="p-6 rounded-xl space-y-4 border border-slate-800 bg-slate-950 max-w-80 w-full">
+                <img alt="Configuração ultrarrápida" src="./assets/zap-icon.svg">
+                <h3 class="text-base font-medium text-white">Configuração ultrarrápida</h3>
+                <p class="text-slate-400 line-clamp-2 pb-4">Lance páginas prontas para produção em minutos com componentes pré-construídos.</p>
+            </div>
+            <div class="p-px rounded-[13px] bg-gradient-to-br from-blue-600 to-slate-800">
+                <div class="p-6 rounded-xl space-y-4 border border-slate-800 bg-slate-950 max-w-80 w-full">
+                    <img alt="Pixel perfeito" src="./assets/thumb-icon.svg">
+                    <h3 class="text-base font-medium text-white">Pixel perfeito</h3>
+                    <p class="text-slate-400 line-clamp-2 pb-4">UI moderna baseada no Figma que se traduz em código exato.</p>
+                </div>
+            </div>
+            <div class="p-6 rounded-xl space-y-4 border border-slate-800 bg-slate-950 max-w-80 w-full">
+                <img alt="Altamente personalizável" src="./assets/shape-icon.svg">
+                <h3 class="text-base font-medium text-white">Altamente personalizável</h3>
+                <p class="text-slate-400 line-clamp-2 pb-4">Classes utilitárias do Tailwind tornam a personalização trivial.</p>
+            </div>
+        </div>
+
+        <div class="mt-40 relative mx-auto max-w-5xl">
+            <div class="absolute -z-50 size-100 -top-10 -left-20 aspect-square rounded-full bg-blue-500/40 blur-3xl"></div>
+            <p class="text-slate-300 text-lg text-left max-w-3xl">PrebuiltUI ajuda você a construir mais rápido transformando sua visão de design em componentes de UI totalmente funcionais e prontos para produção.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 mt-8 gap-10">
+                <div class="md:col-span-2">
+                    <img alt="demonstração de recursos" src="./assets/features-showcase-1.png"></div>
+                <div class="md:col-span-1">
+                    <img alt="demonstração de recursos" class="hover:-translate-y-0.5 transition duration-300" src="./assets/features-showcase-2.png">
+                    <h3 class="text-[24px]/7.5 text-slate-300 font-medium mt-6">Melhor design com maior receita e lucros</h3>
+                    <p class="text-slate-300 mt-2">PrebuiltUI capacita você a construir lindamente e escalar sem esforço.</p>
+                    <a href="https://prebuiltui.com" class="group flex items-center gap-2 mt-4 text-blue-600 hover:text-blue-700 transition">
+                        Saiba mais sobre o produto
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-right size-5 group-hover:translate-x-0.5 transition duration-300" aria-hidden="true">
+                            <path d="M7 7h10v10"></path>
+                            <path d="M7 17 17 7"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="px-4 md:px-16 lg:px-24 xl:px-32 scroll-mt-20">
+        <p class="text-center font-medium text-blue-600 mt-28 px-10 py-2 rounded-full bg-blue-950/70 border border-blue-800 w-max mx-auto">Depoimentos</p>
+        <h3 class="text-3xl font-semibold text-center mx-auto mt-4">Não acredite apenas em nossas palavras</h3>
+        <p class="text-slate-300 text-center mt-2 max-w-xl mx-auto">Ouça o que nossos usuários dizem sobre nós. Estamos sempre procurando maneiras de melhorar. Se você teve uma experiência positiva conosco, deixe uma avaliação.</p>
+
+        <div class="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
+            <div class="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-black to-transparent"></div>
+            <div class="marquee-inner flex transform-gpu min-w-[200%] pt-10 pb-5" id="row1"></div>
+            <div class="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-black to-transparent"></div>
+        </div>
+
+        <div class="marquee-row w-full mx-auto max-w-5xl overflow-hidden relative">
+            <div class="absolute left-0 top-0 h-full w-20 z-10 pointer-events-none bg-gradient-to-r from-black to-transparent"></div>
+            <div class="marquee-inner marquee-reverse flex transform-gpu min-w-[200%] pt-5 pb-10" id="row2"></div>
+            <div class="absolute right-0 top-0 h-full w-20 md:w-40 z-10 pointer-events-none bg-gradient-to-l from-black to-transparent"></div>
+        </div>
+    </section>
+
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="px-4 md:px-16 lg:px-24 xl:px-32 scroll-mt-20">
+        <p class="text-center font-medium text-blue-600 mt-28 px-10 py-2 rounded-full bg-blue-950/70 border border-blue-800 w-max mx-auto">Preços</p>
+        <h3 class="text-3xl font-semibold text-center mx-auto mt-4">Nossos Planos de Preços</h3>
+        <p class="text-slate-300 text-center mt-2 max-w-xl mx-auto">Opções de preços flexíveis projetadas para atender às suas necessidades — seja você iniciante ou escalando.</p>
+        <div class="flex flex-wrap items-center justify-center gap-8 mt-20">
+            <div class="w-72 text-center border border-blue-950 p-6 pb-16 rounded-xl bg-blue-950/30">
+                <p class="font-semibold">Básico</p>
+                <h1 class="text-3xl font-semibold">R$29<span class="text-gray-500 font-normal text-sm">/mês</span></h1>
+                <ul class="list-none text-slate-300 mt-6 space-y-2">
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Acesso a todos os cursos básicos</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Suporte da comunidade</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>10 projetos práticos</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Certificado de conclusão do curso</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Revisão básica de código</p>
+                    </li>
+                </ul><button type="button"
+                    class="w-full py-2.5 rounded-md font-medium mt-7 transition-all bg-blue-500 hover:bg-blue-600">Começar</button>
+            </div>
+            <div class="w-72 text-center border border-blue-950 p-6 pb-16 rounded-xl bg-blue-950 relative">
+                <p class="absolute px-3 text-sm -top-3.5 left-3.5 py-1 bg-blue-400 rounded-full">Mais Popular</p>
+                <p class="font-semibold">Pro</p>
+                <h1 class="text-3xl font-semibold">R$79<span class="text-gray-500 font-normal text-sm">/mês</span></h1>
+                <ul class="list-none text-slate-300 mt-6 space-y-2">
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Acesso a todos os cursos Pro</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Suporte prioritário da comunidade</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>30 projetos práticos</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Certificado de conclusão do curso</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Revisão avançada de código</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Sessões de mentoria 1-a-1</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Assistência para emprego</p>
+                    </li>
+                </ul><button type="button"
+                    class="w-full py-2.5 rounded-md font-medium mt-7 transition-all bg-white text-blue-600 hover:bg-slate-200">Começar</button>
+            </div>
+            <div class="w-72 text-center border border-blue-950 p-6 pb-16 rounded-xl bg-blue-950/30">
+                <p class="font-semibold">Empresarial</p>
+                <h1 class="text-3xl font-semibold">R$199<span class="text-gray-500 font-normal text-sm">/mês</span>
+                </h1>
+                <ul class="list-none text-slate-300 mt-6 space-y-2">
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Acesso a todos os cursos</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Suporte dedicado</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Projetos ilimitados</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Certificado de conclusão do curso</p>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check size-4.5 text-blue-600" aria-hidden="true">
+                            <path d="M20 6 9 17l-5-5"></path>
+                        </svg>
+                        <p>Revisão premium de código</p>
+                    </li>
+                </ul>
+                <button type="button" class="w-full py-2.5 rounded-md font-medium mt-7 transition-all bg-blue-500 hover:bg-blue-600">Começar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="px-4 md:px-16 lg:px-24 xl:px-32">
+        <p class="text-center font-medium text-blue-600 mt-28 px-10 py-2 rounded-full bg-blue-950/70 border border-blue-800 w-max mx-auto">Contato</p>
+        <h3 class="text-3xl font-semibold text-center mx-auto mt-4">Entre em contato conosco</h3>
+        <p class="text-slate-300 text-center mt-2 max-w-xl mx-auto">Pronto para fazer sua marca crescer? Vamos nos conectar e construir algo excepcional juntos.</p>
+
+        <form class="grid sm:grid-cols-2 gap-3 sm:gap-5 max-w-2xl mx-auto text-slate-300 mt-16 w-full">
+            <div>
+                <p class="mb-2 font-medium">Seu nome</p>
+                <div class="flex items-center pl-3 rounded-lg border border-slate-700 focus-within:border-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user size-5" aria-hidden="true">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                    <input placeholder="Digite seu nome" class="w-full p-3 outline-none" type="text" name="name">
+                </div>
+            </div>
+            <div>
+                <p class="mb-2 font-medium">Email</p>
+                <div class="flex items-center pl-3 rounded-lg border border-slate-700 focus-within:border-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail size-5" aria-hidden="true">
+                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    </svg>
+                    <input placeholder="Digite seu email" class="w-full p-3 outline-none" type="email" name="email">
+                    </div>
+            </div>
+            <div class="sm:col-span-2">
+                <p class="mb-2 font-medium">Mensagem</p>
+                <textarea name="message" rows="8" placeholder="Digite sua mensagem" class="focus:border-blue-500 resize-none w-full p-3 outline-none rounded-lg border border-slate-700"></textarea>
+            </div>
+            <button type="submit" class="w-max flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-10 py-3 rounded-full">
+                Enviar
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right size-5" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                </svg>
+            </button>
+        </form>
+    </section>
+
+
+    <!-- Call to action -->
+    <div class="max-w-5xl py-16 mt-40 md:pl-20 md:w-full max-md:mx-4 md:mx-auto flex flex-col md:flex-row max-md:gap-6 items-center justify-between text-left bg-gradient-to-b from-blue-900 to-blue-950 rounded-2xl p-6 text-white">
+        <div>
+            <h1 class="text-4xl md:text-[46px] md:leading-[60px] font-semibold bg-gradient-to-r from-white to-blue-400 text-transparent bg-clip-text">Pronto para experimentar este app?</h1>
+            <p class="bg-gradient-to-r from-white to-blue-400 text-transparent bg-clip-text text-lg">Sua próxima ferramenta favorita está a apenas um clique de distância.</p>
+        </div>
+        <button class="px-12 py-3 text-slate-800 bg-white hover:bg-slate-200 rounded-full text-sm mt-4">Começar</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="flex flex-wrap justify-center md:justify-between overflow-hidden gap-10 md:gap-20 mt-40 py-6 px-6 md:px-16 lg:px-24 xl:px-32 text-[13px] text-gray-500">
+        <div class="flex flex-wrap items-start gap-10 md:gap-35">
+            <a href="#">
+                <img class="size-8 aspect-square" alt="logo do rodapé" src="./assets/favicon.png">
+            </a>
+            <div>
+                <p class="text-slate-100 font-semibold">Produto</p>
+                <ul class="mt-2 space-y-2">
+                    <li><a href="#!" class="hover:text-blue-600 transition">Início</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Suporte</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Preços</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Afiliados</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="text-slate-100 font-semibold">Recursos</p>
+                <ul class="mt-2 space-y-2">
+                    <li><a href="#!" class="hover:text-blue-600 transition">Empresa</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Blog</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Comunidade</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Carreiras</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Sobre</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="text-slate-100 font-semibold">Legal</p>
+                <ul class="mt-2 space-y-2">
+                    <li><a href="#!" class="hover:text-blue-600 transition">Privacidade</a></li>
+                    <li><a href="#!" class="hover:text-blue-600 transition">Termos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="flex flex-col max-md:items-center max-md:text-center gap-2 items-end">
+            <p class="max-w-60">Fazendo cada cliente se sentir valorizado — não importa o tamanho da sua audiência.</p>
+            <div class="flex items-center gap-4 mt-3">
+                <a href="#" target="_blank" rel="noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-dribbble size-5 hover:text-blue-500" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94"></path>
+                        <path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32"></path>
+                        <path d="M8.56 2.75c4.37 6 6 9.42 8 17.72"></path>
+                    </svg>
+                </a>
+                <a href="#" target="_blank" rel="noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin size-5 hover:text-blue-500" aria-hidden="true">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </a>
+                <a href="#" target="_blank" rel="noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-twitter size-5 hover:text-blue-500" aria-hidden="true">
+                        <path
+                            d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z">
+                        </path>
+                    </svg>
+                </a>
+                <a href="#" target="_blank" rel="noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-youtube size-6 hover:text-blue-500" aria-hidden="true">
+                        <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17">
+                        </path>
+                        <path d="m10 15 5-3-5-3z"></path>
+                    </svg>
+                </a>
+            </div>
+            <p class="mt-3 text-center">© 2026 <a href="#" target="_blank">Devstep Studio</a>.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
